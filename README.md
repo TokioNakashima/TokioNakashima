@@ -1,16 +1,14 @@
-## Hi there 👋
+## こんにちは！ 👋
 
-<!--
-**TokioNakashima/TokioNakashima** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 自己紹介（完全に冗談です）
 
-Here are some ideas to get you started:
+- 🔭 現在、タイムマシンの開発に取り組んでいます（納期は昨日でした）
+- 🌱 現在、睡眠中にコーディングする技術を習得中です
+- 👯 猫と協力してキーボードの上を歩くプロジェクトを進めています
+- 🤔 なぜバグは常に金曜日の17時に現れるのか、誰か教えてください
+- 💬 コーヒーとスタックオーバーフローについて何でも聞いてください
+- 📫 連絡先：carrier-pigeon@example.com（伝書鳩で返信します）
+- 😄 代名詞：Ctrl/Alt/Del
+- ⚡ 面白い事実：私のコードは量子コンピューターで実行すると、同時に動作と停止をします
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**警告**: このプロフィールは100%冗談です。真面目に受け取らないでください 😄
